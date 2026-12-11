@@ -1,4 +1,4 @@
-# 4. MÉTAFORA DE INTERFAZ
+# 4. Metáfora de interfaz
 
 Responsable: Ignacio Tabilo
 

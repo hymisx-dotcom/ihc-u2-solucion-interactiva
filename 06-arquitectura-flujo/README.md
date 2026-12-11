@@ -1,9 +1,9 @@
-# 6. ARQUITECTURA DE INFORMACIÓN Y FLUJO DE USUARIO
+# 6. Arquitectura de información y flujo de usuario
 
 Responsable: Valentina González
 
 ## 6.1. Mapa de contenidos
-La arquitectura organiza al Blackboard en tres niveles. El botón “Aa” está en el primero, de manera visible, para que cualquier función quede a un máximo de dos clics (RNF1). El segundo nivel es el panel de accesibilidad, que se abre desde cualquier página. El tercero reúne las funciones que se usan en el lugar donde se necesitan: el botón “Escuchar” en la página de lectura, el micrófono en los campos de texto y la lupa en el contenido de la clase en vivo.
+La arquitectura organiza Blackboard en tres niveles. El botón “Aa” está en el primero, de manera visible, para que cualquier función quede a un máximo de dos clics (RNF1). El segundo nivel es el panel de accesibilidad, que se abre desde cualquier página. El tercero reúne las funciones que se usan en el lugar donde se necesitan: el botón “Escuchar” en la página de lectura, el micrófono en los campos de texto y la lupa en el contenido de la clase en vivo.
 
 *(Insertar Figura 4: Mapa de contenidos del panel de accesibilidad)*
 

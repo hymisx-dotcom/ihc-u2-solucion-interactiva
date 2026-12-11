@@ -2,8 +2,6 @@
 
 Responsable: Adolfo Gaete
 
-Texto copiado del informe.
-
 Un modelo conceptual es una descripción de alto nivel sobre cómo se organiza y funciona un sistema: qué pueden hacer las personas con él y qué conceptos necesitan manejar para usarlo (Rogers et al., 2023, como se citó en Méndez Alegría, 2026b). No define todavía colores ni pantallas; ordena la lógica sobre la que después se diseña la interfaz.
 
 ## Qué hará el sistema

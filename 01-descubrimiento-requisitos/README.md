@@ -2,8 +2,6 @@
 
 Responsable: Adolfo Gaete (parte A) y Daniela Barrientos (parte B)
 
-Texto copiado del informe.
-
 ## Problema de interacción
 
 Blackboard muestra los menús, los anuncios y el material de los cursos con una sola apariencia: fondo blanco y letra de tamaño fijo. Todo se lee con la vista. Como las opciones de accesibilidad que existen no están a la vista, el estudiante recurre al zoom del navegador o al modo oscuro del sistema, que desordenan el diseño o no funcionan igual en el celular. En la clase en vivo desde el celular (Blackboard Collaborate), la presentación o pizarra del docente se ve pequeña y no se puede ampliar bien.
@@ -12,7 +10,7 @@ Blackboard tiene una herramienta de accesibilidad, Ally, que el equipo no conoc�
 
 ![Figura 1](figura1-ally-descargas.png)
 
-*Figura 1: """Problemas para descargar formatos alternativos""" (Elaboración propia).*
+*Figura 1: "Problemas para descargar formatos alternativos" (Elaboración propia).*
 
 | Función buscada | Qué ofrece Ally hoy | Qué falta |
 | --- | --- | --- |
@@ -22,7 +20,7 @@ Blackboard tiene una herramienta de accesibilidad, Ally, que el equipo no conoc�
 | Dictado por voz | Nada | No existe |
 | Zoom en clase en vivo desde el celular | Nada | Ally no funciona en Collaborate |
 
-*Tabla 1: """Lo que se ve en blackboard""" (Elaboración propia).*
+*Tabla 1: "Lo que se ve en blackboard" (Elaboración propia).*
 
 Por lo tanto, el problema es de acceso más que de falta de funciones. Lo que existe está detrás de un ícono pequeño, funciona archivo por archivo y obliga a descargar y esperar, algo difícil para alguien con poca experiencia digital o que ese día no se siente bien.
 
@@ -48,7 +46,7 @@ Además de las discapacidades permanentes, cualquier usuario puede tener una tem
 | Brazo o mano lesionada (temporal) | Escribir y estudiar sin teclado | Dictado por voz y lectura en voz alta |
 | Se conecta desde el celular (trayecto, trabajo) | Ver el contenido compartido en clase | Zoom en la clase en vivo de Collaborate |
 
-*Tabla 2: """Perfiles dentro de ese grupo""" (Elaboración propia).*
+*Tabla 2: "Perfiles dentro de ese grupo" (Elaboración propia).*
 
 Usuario secundario: los docentes, que publican el contenido. Si la plataforma permite adaptar la lectura, no tienen que preparar el material en otros formatos.
 
@@ -65,7 +63,7 @@ Para representar al usuario principal se construyó la siguiente persona. Es un 
 | Manejo tecnológico | Alto. Usa modo oscuro en su celular y escucha podcasts a diario. |
 | Frase que la representa | "Después de ocho horas frente a la pantalla en el trabajo, lo último que quiero es leer treinta páginas en fondo blanco." |
 
-*Tabla 3: """Usuario objetivo""" (Elaboración propia).*
+*Tabla 3: "Usuario objetivo" (Elaboración propia).*
 
 ## Contexto de uso
 
@@ -81,7 +79,7 @@ La siguiente tabla ordena el contexto según dónde, cuándo y cómo se usa la p
 | Estado del usuario | Cansancio visual, menor atención al final del día y, a veces, dolor de cabeza o una lesión temporal. | Acceso en uno o dos toques, efecto inmediato y dictado por voz como alternativa al teclado. |
 | Entorno social | Estudia solo. En la clase en vivo comparte la sesión con el docente y sus compañeros. | Que el zoom cambie solo la vista propia, sin afectar a los demás. |
 
-*Tabla 4: """Diseño de la interfaz""". (Elaboración propia).*
+*Tabla 4: "Diseño de la interfaz". (Elaboración propia).*
 
 ## Tarea principal
 
@@ -109,5 +107,5 @@ Tareas secundarias: responder en un foro o en una evaluación dictando en vez de
 | RNF4 | Voz en español con pronunciación natural | Usabilidad | Media |
 | RNF5 | Usarse sin capacitación previa, incluso por personas con poca experiencia digital: íconos y nombres simples, siempre en el mismo lugar | Aprendibilidad | Alta |
 
-*Tabla 5: """Listado de requisitos""". (Elaboración propia).*
+*Tabla 5: "Listado de requisitos". (Elaboración propia).*
 

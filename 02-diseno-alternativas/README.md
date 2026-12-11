@@ -33,8 +33,6 @@ No se desarrolla nada nuevo. La universidad da a conocer lo que ya existe con un
 
 *Tabla 5: Comparación de propuestas (elaboración propia).*
 
-Elegimos la alternativa A, un panel de accesibilidad integrado en Blackboard, porque es la única que cubre las cinco funciones en computador y celular sin que el estudiante tenga que instalar, descargar ni configurar nada.
-
 ## Justificación de la alternativa seleccionada
 
 Elegimos la alternativa A, un panel de accesibilidad integrado en Blackboard, porque es la única que cubre las cinco funciones en computador y celular sin que el estudiante tenga que instalar, descargar ni configurar nada.

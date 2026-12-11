@@ -1,4 +1,4 @@
-# 5. TIPOS DE INTERACCIÓN
+# 5. Tipos de interacción
 
 Responsable: Ignacio Tabilo
 

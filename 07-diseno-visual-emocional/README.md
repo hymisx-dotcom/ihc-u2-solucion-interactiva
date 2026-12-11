@@ -1,4 +1,4 @@
-# 7. DISEÑO VISUAL Y EMOCIONAL
+# 7. Diseño visual y emocional
 
 Responsable: Valentina González
 
@@ -14,7 +14,7 @@ Las decisiones visuales responden a la persona (Camila), al contexto de uso (noc
 *   **Tamaño:** Texto base de 16 px con cuatro niveles (100 %, 125 %, 150 % y 200 %), que cumple RF2 y la ampliación hasta 200 % que pide WCAG 1.4.4.
 *   **Espaciado:** Interlineado de 1,5 y líneas de unas 60 a 80 letras, para no cansar la vista en lecturas largas.
 *   **Tipografía:** Sans-serif simple, sin cursivas largas ni mayúsculas continuas.
-*   **Zonas táctiles:** Botones de al menos 44 × 44 px, útiles para quién tiene un brazo lesionado o usa el celular en movimiento.
+*   **Zonas táctiles:** Botones de al menos 44 × 44 px, útiles para quien tiene un brazo lesionado o usa el celular en movimiento.
 *   **Alcance del cambio:** El tamaño de letra modifica solo el texto, no toda la página, para que no se desordenen menús ni tablas.
 
 ## 7.3. Colores
