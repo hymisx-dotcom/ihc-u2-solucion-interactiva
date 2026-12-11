@@ -9,8 +9,7 @@ Agrupa los hallazgos de los apartados 2, 3 y 5 por frecuencia y severidad, y sep
 | Origen | Archivo | Cuántos |
 |---|---|---|
 | Evaluación heurística | `../02-evaluacion-heuristica/hallazgos-heuristicos.csv` | 10 heurísticas revisadas (HE1 a HE10): 9 con problemas y HE8 sin problema |
-| Prueba con usuarios | ihc-u2-solucion-interactiva/unidad-3/03-prueba-usabilidad
-/bitacora.csv | 14 registros (N° 1 a 14) |
+| Prueba con usuarios | `../03-prueba-usabilidad/bitacora.csv` | 14 registros (N° 1 a 14) |
 | Evaluación de accesibilidad | `../05-evaluacion-accesibilidad/hallazgos-accesibilidad.csv` | 7 (AC1 a AC7) |
 
 Los tres usan la escala de severidad de Nielsen de 0 a 4, así que se pueden comparar directamente. En total son 30 registros, que se agrupan en 22 problemas distintos (G1 a G22).
@@ -31,4 +30,4 @@ Un mismo problema visto por métodos distintos se cuenta una sola vez, con la se
 
 ## Qué hay en esta carpeta
 
-- `analisis.md`: hallazgos cualitativos, resultados cuantitativos y la tabla de problemas agrupados por severidad y frecuencia.llazgos agrupados, los conteos por severidad y por frecuencia, y los gráficos si los hay.
+- `analisis.md`: hallazgos cualitativos, resultados cuantitativos y la tabla de problemas agrupados por severidad y frecuencia.
