@@ -1,6 +1,8 @@
 # Panel de accesibilidad para Blackboard
 
-Trabajo grupal de la Unidad 2 del ramo Interacción Humano Computador (EINGT1022) de la Universidad Mayor. Profesora Yenny Méndez. Fecha de entrega: 17 de noviembre de 2026.
+Trabajo grupal del ramo Interacción Humano Computador (EINGT1022) de la Universidad Mayor. Profesora Yenny Méndez.
+
+El repositorio cubre dos unidades. En la Unidad 2 diseñamos la solución y en la Unidad 3 la evaluamos y propusimos su siguiente iteración.
 
 ## De qué se trata
 
@@ -19,6 +21,8 @@ Enlace de Figma: https://www.figma.com/design/qascquLzTrJLtCRihyw5VI
 
 ## Cómo está ordenado
 
+### Unidad 2 · Diseño de la solución
+
 Hay una carpeta por cada apartado del informe:
 
 | Carpeta | Apartado | Responsable |
@@ -33,6 +37,10 @@ Hay una carpeta por cada apartado del informe:
 | [08-prototipado](08-prototipado) | 8. Prototipado | Demis Palomera |
 | [09-uso-github](09-uso-github) | 9. Uso de GitHub | Demis Palomera |
 | [informe](informe) | Informe final en Word y PDF | Todos |
+
+### Unidad 3 · Evaluación de la interacción
+
+La evaluación del prototipo está completa en [unidad-3](unidad-3), con una carpeta por apartado y el mismo criterio de nombres. Ahí van la evaluación heurística, la prueba con usuarios, las métricas, la revisión de accesibilidad, el análisis de los hallazgos y la propuesta de rediseño.
 
 Lo que fuimos haciendo está anotado en el [registro de avances](09-uso-github/registro-avances.md) y lo que acordamos como grupo está en [acuerdos](09-uso-github/acuerdos.md).
 
