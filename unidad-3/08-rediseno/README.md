@@ -4,7 +4,13 @@ Responsable: Demis Palomera
 
 Cambios concretos para al menos tres de los hallazgos priorizados en el apartado 7, cada uno justificado con la evidencia recogida.
 
-## Qué va en esta carpeta
+## Archivos
+
+| Archivo | Para qué |
+| --- | --- |
+| [apartado-2.8.md](apartado-2.8.md) | El texto del apartado, tal como quedó en el informe |
+
+## Qué más va en esta carpeta
 
 La tabla que relaciona cada hallazgo priorizado con el cambio propuesto y su justificación, y los bocetos o capturas que muestren el antes y el después cuando el cambio se pueda dibujar.
 

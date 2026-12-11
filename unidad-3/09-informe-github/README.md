@@ -8,7 +8,7 @@ Este apartado cubre dos cosas: que el informe quede consolidado con una estructu
 
 | Archivo | Para qué |
 | --- | --- |
-| [apartado-2.9.md](apartado-2.9.md) | El texto del apartado, listo para pegar en el informe |
+| [apartado-2.9.md](apartado-2.9.md) | El texto del apartado, tal como quedó en el informe |
 
 ## Repositorio
 
