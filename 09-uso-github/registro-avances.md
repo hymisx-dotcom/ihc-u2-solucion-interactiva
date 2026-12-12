@@ -12,7 +12,7 @@ Cada vez que alguien sube algo agrega una fila acá.
 | 11-12-2026 | Ignacio Tabilo | 2 y 5 | Hallazgos, capturas, resultados y scripts en `unidad-3` |
 | 11-12-2026 | Daniela Barrientos | 1 | Planificación de la evaluación en el informe, con las tareas y las métricas |
 | 11-12-2026 | Demis Palomera | 9 | Carpetas de la Unidad 3, plantillas de bitácora y métricas, y documentación del repositorio |
-| | Adolfo Gaete | 3 y 4 | Prueba de usabilidad y cálculo de las métricas |
+|07-12-2026 | Adolfo Gaete | 3 y 4 | Prueba de usabilidad y cálculo de las métricas |
 | 11-12-2026 | Valentina González | 6 y 7 | Análisis de los hallazgos y matriz de priorización |
 | 12-12-2026 | Demis Palomera | 8 | Propuesta de rediseño sobre los problemas de Prioridad 1 y 2 del apartado 7 |
 | | Todos | Informe | Subir el informe final a la carpeta informe |
