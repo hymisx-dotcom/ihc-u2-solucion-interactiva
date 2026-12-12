@@ -1,2 +1,15 @@
 id,participante,tarea,paso,hallazgo,que_esperaba_el_participante,evidencia,frecuencia,impacto,persistencia,severidad,cita_textual,observaciones
-PU-01,,,,,,,,,,,,
+1,P2,T1,Encontrar «Aa»,Tardó 47 s; revisó el menú del curso y su perfil antes,,Cita textual,,,,2,¿Esto estará en mi perfil?,Tema: Botón Aa
+2,P3,T1,Activar modo oscuro,Buscó un botón Guardar; no vio el guardado automático,,Cita textual,,,,1,¿Y no hay que guardar?,Tema: Guardado
+3,P3,T1,Subir la letra,Llegó al máximo de A+ y esperaba más,,Cita textual,,,,1,¿Hasta aquí no más llega?,Tema: Tamaño de letra
+4,P2,T1,Cambiar la velocidad,Cerró el panel y no encontró la velocidad; necesitó orientación,,Cita textual,,,,3,"Ya lo cerré, ¿dónde quedó lo de la velocidad?",Tema: Velocidad
+5,P4,T1,Cambiar la velocidad,Cerró el panel; encontró el reproductor solo tras ~40 s,,Abrió el panel dos veces más,,,,2,,Tema: Velocidad
+6,P1,T1,Cambiar la velocidad,"Se pasó de 1,5x y dio la vuelta al ciclo",,Cita textual,,,,1,"Me pasé, ¿cómo vuelvo atrás?",Tema: Velocidad
+7,P2,T1,Seguir la lectura,No distinguía la frase resaltada en modo oscuro,,Cita textual,,,,3,No sé en qué parte va,Tema: Resaltado
+8,P4,T1,Pausar y retomar,Detuvo en vez de pausar; volvió a partir desde el inicio,,Cita textual,,,,2,Otra vez desde arriba,Tema: Lectura desde el inicio
+9,P1,T2,Iniciar el dictado,Dudó ante el permiso del micrófono,,Cita textual,,,,1,¿Para qué me pide el micrófono?,Tema: Dictado
+10,P2,T2,Dictar,Micrófono bloqueado; creyó que el texto de ejemplo era suyo,,Cita textual,,,,3,Yo no dije eso... ¿o sí?,Tema: Dictado
+11,P2,T2,Publicar,Tocó Publicar tres veces sin ver cambios,,Cita textual,,,,3,No pasa nada,Tema: Confirmación al publicar
+12,P3,T2,Publicar,Sin confirmación; preguntó al moderador,,Cita textual,,,,3,¿Se publicó?,Tema: Confirmación al publicar
+13,P4,T3,Restablecer la vista,No encontró cómo volver a la vista completa; necesitó pista,,Cita textual,,,,2,¿Cómo la dejo como estaba?,Tema: Zoom clase
+14,P4,T3,Ampliar,Preguntó si los demás verían el zoom,,Cita textual,,,,1,¿El profe ve que hice zoom?,Tema: Zoom clase
