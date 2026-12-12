@@ -1,2 +1,6 @@
-participante,t1_exito,t1_segundos,t1_segundos_hasta_aa,t1_seq,t2_exito,t2_segundos,t2_seq,t3_exito,t3_segundos,t3_seq,sus_01,sus_02,sus_03,sus_04,sus_05,sus_06,sus_07,sus_08,sus_09,sus_10,sus_total
-P1,,,,,,,,,,,,,,,,,,,,,
+participante,t1_exito,t1_segundos,t1_segundos_hasta_aa,t1_errores,t1_seq,t2_exito,t2_segundos,t2_errores,t2_seq,t3_exito,t3_segundos,t3_errores,t3_seq,sus_01,sus_02,sus_03,sus_04,sus_05,sus_06,sus_07,sus_08,sus_09,sus_10,sus_total
+P1,Éxito,128,9,1,6,Éxito,74,1,5,Éxito,38,0,7,4,2,4,1,4,2,5,2,4,1,82.5
+P2,Éxito con ayuda,290,47,4,3,Fracaso,180,3,2,Éxito,82,1,5,3,3,3,4,3,2,3,3,2,4,45
+P3,Éxito,176,21,2,5,Éxito con ayuda,132,2,4,Éxito,45,0,6,4,2,4,2,3,3,4,2,3,2,67.5
+P4,Éxito,154,14,2,5,Éxito,88,1,5,Éxito con ayuda,121,3,4,4,2,4,2,4,2,4,2,4,1,77.5
+P5,Éxito,97,6,0,7,Éxito,61,0,6,Éxito,29,0,7,5,1,5,1,4,2,5,1,5,1,95
