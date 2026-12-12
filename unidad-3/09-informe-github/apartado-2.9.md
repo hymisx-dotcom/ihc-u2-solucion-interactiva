@@ -17,16 +17,16 @@ El prototipo no se movió ni se duplicó. Sigue en 08-prototipado/prototipo, que
 | Carpeta | Apartado | Qué contiene |
 | --- | --- | --- |
 | 01-planificacion | 2.1 | Guion de moderación, consentimiento informado y los cuestionarios SEQ y SUS |
-| 02-evaluacion-heuristica | 2.2 | Los 11 hallazgos en formato CSV y las capturas que los respaldan |
+| 02-evaluacion-heuristica | 2.2 | Los hallazgos de la inspección en formato CSV y las capturas que los respaldan |
 | 03-prueba-usabilidad | 2.3 | Bitácora de las sesiones y evidencia anonimizada |
 | 04-metricas | 2.4 | Datos por participante y el cálculo de las cuatro métricas |
-| 05-evaluacion-accesibilidad | 2.5 | Los 12 hallazgos, los 32 pares de contraste, los resultados de las dos ejecuciones y los scripts de las pruebas |
-| 06-analisis | 2.6 | Hallazgos agrupados por frecuencia y severidad |
+| 05-evaluacion-accesibilidad | 2.5 | Los hallazgos de accesibilidad, los 32 pares de contraste, los resultados de las dos ejecuciones y los scripts de las pruebas |
+| 06-analisis | 2.6 | Los 30 registros agrupados en 22 problemas, por severidad y frecuencia |
 | 07-priorizacion | 2.7 | Matriz de priorización y lista ordenada de atención |
 | 08-rediseno | 2.8 | Propuestas de cambio con su justificación |
 | 09-informe-github | 2.9 | Documentación del repositorio y del proceso |
 
-*Tabla 13: "Correspondencia entre los apartados del informe y las carpetas del repositorio" (Elaboración propia).*
+*Tabla 19: "Correspondencia entre los apartados del informe y las carpetas del repositorio" (Elaboración propia).*
 
 ## 2.9.2. Cómo trabajamos
 
@@ -46,4 +46,6 @@ Esta separación responde a lo que pide la pauta en este apartado: el informe co
 
 ## 2.9.4. Trazabilidad de los hallazgos
 
-Cada hallazgo del informe tiene un identificador que también aparece en el repositorio. Los heurísticos van de HE-01 a HE-11, los de accesibilidad de AC-01 a AC-12 y los de la prueba con usuarios llevan el prefijo PU. Los tres grupos usan la escala de severidad de 0 a 4 de Nielsen (1994), lo que permitió cruzarlos en la matriz del apartado 2.7 sin convertir ninguna escala y citarlos directamente en las propuestas del apartado 2.8.
+Cada hallazgo del informe tiene un identificador que también aparece en el repositorio. La evaluación heurística numera los suyos con el prefijo HE, la de accesibilidad con AC y la prueba con usuarios los cita por el número de bitácora. Los tres usan la escala de severidad de 0 a 4 de Nielsen (1994), así que se pudieron comparar en el apartado 2.6 sin convertir ninguna escala.
+
+El apartado 2.6 juntó los registros que describían el mismo problema y les dio un segundo identificador, de G1 a G22, que es el que usan la matriz del apartado 2.7 y las propuestas del apartado 2.8. La correspondencia entre los dos conjuntos está en `unidad-3/06-analisis/analisis.md`, de modo que desde cualquier propuesta de rediseño se puede llegar al registro original y a la captura que lo respalda.

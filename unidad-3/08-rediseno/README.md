@@ -2,7 +2,7 @@
 
 Responsable: Demis Palomera
 
-Cambios concretos para al menos tres de los hallazgos priorizados en el apartado 7, cada uno justificado con la evidencia recogida.
+Cambios concretos para los problemas que encabezan la priorización del apartado 7, cada uno justificado con la evidencia recogida. La pauta pide al menos tres; acá se desarrollan seis: los cuatro de Prioridad 1 (G1, G2, G3 y G4) y los dos de Prioridad 2 (G5 y G6).
 
 ## Archivos
 
@@ -18,4 +18,4 @@ Si alguna propuesta se alcanza a implementar en el prototipo de [`08-prototipado
 
 ## Entrada
 
-La lista ordenada del [apartado 7](../07-priorizacion). Cada propuesta cita el identificador del hallazgo (`HE-`, `PU-` o `AC-`) y la evidencia que lo respalda.
+La lista ordenada del [apartado 7](../07-priorizacion). Cada propuesta cita el problema agrupado (`G1` a `G22`) tal como quedó en [`../06-analisis/analisis.md`](../06-analisis/analisis.md), que es donde está la correspondencia con los registros originales de los apartados 2, 3 y 5.

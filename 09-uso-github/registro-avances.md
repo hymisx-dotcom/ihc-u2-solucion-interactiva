@@ -14,7 +14,7 @@ Cada vez que alguien sube algo agrega una fila acá.
 | 11-12-2026 | Demis Palomera | 9 | Carpetas de la Unidad 3, plantillas de bitácora y métricas, y documentación del repositorio |
 | | Adolfo Gaete | 3 y 4 | Prueba de usabilidad y cálculo de las métricas |
 | 11-12-2026 | Valentina González | 6 y 7 | Análisis de los hallazgos y matriz de priorización |
-| | Demis Palomera | 8 | Propuesta de rediseño |
+| 12-12-2026 | Demis Palomera | 8 | Propuesta de rediseño sobre los problemas de Prioridad 1 y 2 del apartado 7 |
 | | Todos | Informe | Subir el informe final a la carpeta informe |
 
 ## Unidad 2 · Solución interactiva centrada en usuarios
